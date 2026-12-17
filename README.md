@@ -218,17 +218,8 @@ Frontend runs at:
 
 ---
 
-## Future Improvements
-
-- Implement authentication and authorization.
-- Add advanced inventory tracking.
-- Improve input validation and error handling.
-- Add inventory reports and analytics.
-
----
-
 ## Author
 
-**Shreyas P V **
+**Shreyas P V**
 
 B.Tech – Computer Science and Engineering
