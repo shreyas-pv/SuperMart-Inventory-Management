@@ -229,6 +229,6 @@ Frontend runs at:
 
 ## Author
 
-**Shreyas P.V.**
+**Shreyas P V **
 
 B.Tech – Computer Science and Engineering
